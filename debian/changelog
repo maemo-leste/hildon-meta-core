@@ -1,3 +1,9 @@
+hildon-meta-core (2.19) unstable; urgency=medium
+
+  * depend on SGX mesa for OMAP devices
+
+ -- Ivaylo Dimitrov <ivo.g.dimitrov.75@gmail.com>  Thu, 30 Jul 2026 05:48:33 +0300
+
 hildon-meta-core (2.18) unstable; urgency=medium
 
   * Update iio-sensor-proxy dependency
