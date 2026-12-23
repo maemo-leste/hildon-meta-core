@@ -60,7 +60,7 @@ Depends:
  hildon-meta | hildon-meta-core,
  linux-image-omap,
  maemo-kernel-config-n900,
- leste-config-n900,
+ leste-config-n900 (>= 1.159-1),
  firmware-ti-connectivity,
  xserver-xorg-video-omap (>= 0.5.0),
  sgx-ddk-um-ti343x,
@@ -183,7 +183,7 @@ Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
  linux-image-omap,
- leste-config-mapphone,
+ leste-config-mapphone (>= 1.159-1),
  leste-config-droid4,
  maemo-kernel-config-mapphone,
  droid4-kexecboot-config,
@@ -235,7 +235,7 @@ Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
  linux-image-omap,
- leste-config-mapphone,
+ leste-config-mapphone (>= 1.159-1),
  leste-config-droid3,
  maemo-kernel-config-mapphone,
  droid3-kexecboot-config,
@@ -287,7 +287,7 @@ Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
  linux-image-omap,
- leste-config-mapphone,
+ leste-config-mapphone (>= 1.159-1),
  leste-config-bionic,
  maemo-kernel-config-mapphone,
  bionic-kexecboot-config,
@@ -340,7 +340,7 @@ Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
  linux-image-omap,
- leste-config-mapphone,
+ leste-config-mapphone (>= 1.159-1),
  leste-config-xt910,
  maemo-kernel-config-mapphone,
  xt910-kexecboot-config,
@@ -393,7 +393,7 @@ Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
  linux-image-omap,
- leste-config-mapphone,
+ leste-config-mapphone (>= 1.159-1),
  leste-config-xt912,
  maemo-kernel-config-mapphone,
  xt912-kexecboot-config,
@@ -446,7 +446,7 @@ Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
  linux-image-omap,
- leste-config-mapphone,
+ leste-config-mapphone (>= 1.159-1),
  leste-config-mz617,
  maemo-kernel-config-mapphone,
  mz617-kexecboot-config,
