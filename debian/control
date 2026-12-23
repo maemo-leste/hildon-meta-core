@@ -58,7 +58,7 @@ XB-Maemo-Flags: reboot, system-update
 Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
- linux-image-omap,
+ linux-image-omap (>= 6.18.69.0-1),
  maemo-kernel-config-n900,
  leste-config-n900 (>= 1.159-1),
  firmware-ti-connectivity,
@@ -182,7 +182,7 @@ XB-Maemo-Flags: reboot, system-update
 Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
- linux-image-omap,
+ linux-image-omap (>= 6.18.69.0-1),
  leste-config-mapphone (>= 1.159-1),
  leste-config-droid4,
  maemo-kernel-config-mapphone,
@@ -234,7 +234,7 @@ XB-Maemo-Flags: reboot, system-update
 Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
- linux-image-omap,
+ linux-image-omap (>= 6.18.69.0-1),
  leste-config-mapphone (>= 1.159-1),
  leste-config-droid3,
  maemo-kernel-config-mapphone,
@@ -286,7 +286,7 @@ XB-Maemo-Flags: reboot, system-update
 Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
- linux-image-omap,
+ linux-image-omap (>= 6.18.69.0-1),
  leste-config-mapphone (>= 1.159-1),
  leste-config-bionic,
  maemo-kernel-config-mapphone,
@@ -339,7 +339,7 @@ XB-Maemo-Flags: reboot, system-update
 Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
- linux-image-omap,
+ linux-image-omap (>= 6.18.69.0-1),
  leste-config-mapphone (>= 1.159-1),
  leste-config-xt910,
  maemo-kernel-config-mapphone,
@@ -392,7 +392,7 @@ XB-Maemo-Flags: reboot, system-update
 Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
- linux-image-omap,
+ linux-image-omap (>= 6.18.69.0-1),
  leste-config-mapphone (>= 1.159-1),
  leste-config-xt912,
  maemo-kernel-config-mapphone,
@@ -445,7 +445,7 @@ XB-Maemo-Flags: reboot, system-update
 Architecture: all
 Depends:
  hildon-meta | hildon-meta-core,
- linux-image-omap,
+ linux-image-omap (>= 6.18.69.0-1),
  leste-config-mapphone (>= 1.159-1),
  leste-config-mz617,
  maemo-kernel-config-mapphone,
